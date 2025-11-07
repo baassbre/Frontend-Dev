@@ -1,0 +1,138 @@
+
+* { box-sizing: border-box; } /* Padding und Border werden zur Gesamtbreite addiert */
+html,body{ height:100%; } /* für min-height:100vh */
+
+body{
+  margin:0;
+  font-family: Inter;
+  background:#ffffff;
+  color:#000;
+overflow-x: hidden; /* verhindert horizontales Scrollen, Ränder werden aber abgeschnitten */
+}
+
+/* -- Sidebar (vertikal, links) -- */
+.sidebar{
+  position:fixed;
+  left:28px;
+  top:40px;
+  z-index:30;
+}
+.sidebar__list{
+  list-style:none;
+  padding:0;
+  margin:0;
+  display:flex;
+  flex-direction:column;
+  gap:18px;
+}
+.sidebar__link{
+  text-decoration:none;
+  color: #111;
+  font-size:0.95rem;
+  letter-spacing:0.02em;
+  opacity:0.92;
+}
+.sidebar__link:focus,
+.sidebar__link:hover{
+  opacity:1;
+  outline: none;
+  text-decoration: underline;
+}
+
+
+
+
+/* -- Main Container -- */
+.hero{
+  min-height:100vh;
+  display:block;
+  position:relative;
+  top: 200px;
+  overflow:visible; /* -- Randabfallend -- */
+}
+
+/* Bild1 */ 
+.hero__ref{
+  position:absolute;
+  width: 20%;
+    height:auto;
+  left: 20vw;
+  top:0;
+  z-index:20;
+}
+
+/* schwarzes Band quer über die Seite */
+.band{
+  position:relative;
+  top: 70vh; 
+  width:100%;
+  height:20vh; /* Desktop-Höhe des Bandes */
+  background:#000;
+  margin-top:-12vh; /* zieht das Band hoch, damit es die Headline überlappt */
+  z-index:10;
+  display:flex;
+  align-items:center;
+  justify-content:flex-start;
+}
+
+/* Headline, überlappt mit dem Band */
+.hero__headline{
+  position:relative;
+  margin:0;
+  padding:0;
+  font-weight: 400;
+  line-height:0.85;
+  letter-spacing:-1px;
+  font-size: calc(40vw + 60px); /* responsive */
+  text-transform:lowercase;
+  color:#000;
+  display:block;
+  white-space:nowrap; /* kein Zeilenumbruch */
+  transform:translateY(6vh); /* optische Justierung */ 
+}
+
+
+.hero__label{
+  position:relative; /* richtet sich an headline (position:relativ) aus */
+  left:180px; /* etwas links von der Mitte */
+  top:calc(50vh - 8vh);
+  font-weight:600;
+  font-size:4rem;
+  z-index:25;
+}
+
+
+/* -- Responsiveness -- */
+@media (max-width: 1024px){
+  .hero__headline{ font-size: calc(12vw + 40px); }
+  .band{ height:18vh; padding-left:10vw; }
+  .hero__label{ left:120px; top:calc(45vh - 6vh); }
+  .band__mosaic{ width:120px; height:90px; }
+}
+
+@media (max-width: 768px){
+  .sidebar{ left:16px; top:18px; }
+  .sidebar__list{ gap:12px; }
+  .sidebar__link{ font-size:0.92rem; }
+
+  .hero{
+    padding:0 4vw;
+  }
+  .hero__headline{
+    font-size: calc(9vw + 28px);
+    transform:translateY(4vh);
+  }
+  .band{
+    height:16vh;
+    margin-top:-8vh;
+    padding-left:8vw;
+  }
+  .band__mosaic{ width:90px; height:70px; }
+  .hero__label{ left:90px; font-size:1rem; top:calc(40vh - 5vh); }
+}
+
+@media (max-width:420px){
+  .hero__headline{ font-size: calc(8vw + 20px); }
+  .band{ height:14vh; }
+  .band__mosaic{ display:block; margin-left:auto; margin-right:auto; }
+}

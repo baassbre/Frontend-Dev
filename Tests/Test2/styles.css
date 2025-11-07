@@ -1,0 +1,106 @@
+
+
+
+
+
+
+
+
+
+/* Basis-Reset */
+* { box-sizing: border-box; }
+html, body { height: 100%; margin: 0; padding: 0; }
+body {
+  font-family: Inter;
+  background: #fff;
+  color: #000;
+  overflow-x: hidden; /* verhindert horizontales Scrollen, Ränder werden aber abgeschnitten */
+}
+
+/* HERO: der sichtbare Viewport-Bereich */
+.hero {
+  position: relative;
+  width: 100vw;          /* nimmt die gesamte Viewport-Breite */
+  height: 100vh;         /* volle Höhe für starke Wirkung */
+  display: flex;
+  align-items: center;
+  justify-content: center; /* Zentriert den Text im Viewport — die sehr große Schrift ragt dennoch heraus */
+  overflow: hidden;      /* verhindert Scrollbars und schneidet die Buchstaben an den Rändern ab */
+  padding: 0;
+}
+
+/* DIE GROSSE HEADLINE - läuft links/rechts aus dem Viewport */
+.hero__headline {
+  margin: 0;
+  padding: 0;
+  white-space: nowrap;   /* eine Zeile, keine Umbrüche */
+  font-weight: 400;
+  line-height: 0.85;
+  letter-spacing: -1px;
+  text-transform: lowercase;
+  color: #000;
+
+  /* responsive Größe: kombiniert vw (proportional) mit einem Basiswert */
+  font-size: calc(18vw + 80px);
+
+  /* positioniert das Wort leicht nach oben/optisch */
+  transform: translateY(4vh);
+
+  /* z-index hoch, falls weitere Elemente (Labels, Balken) drüber liegen sollen */
+  z-index: 2;
+  pointer-events: none;  /* verhindert versehentliche Markierungen beim Drag */
+}
+
+/* kleines Label (optional), z.B. 'visual' */
+.hero__label {
+  position: absolute;
+  left: 8vw;
+  top: 34vh;
+  font-weight: 600;
+  font-size: clamp(3rem, 1.4vw, 1.3rem);
+  letter-spacing: 4px;
+  z-index: 5;
+  color: #111;
+}
+
+
+/* ----- Neu: Ultra-HD / 4K Screens ----- */
+@media (min-width: 2560px) {
+  .hero__headline {
+    font-size: calc(12vw + 120px); /* auf 4K etwas dezenter, aber immer noch groß */
+  }
+  
+  .hero__label {
+    font-size: 1.6rem;
+    left: 10vw;
+    top: 32vh;
+    }
+}
+
+/* Anpassungen für mittlere / kleine Bildschirme */
+@media (max-width: 1200px) {
+  .hero__headline {
+    font-size: calc(22vw + 40px);
+  }
+}
+
+@media (max-width: 768px) {
+  /* Mobil: Headline kleiner, aber soll weiterhin überlaufen */
+  .hero__headline {
+    font-size: calc(36vw + 18px);
+    transform: translateY(2vh);
+  }
+
+  .hero__label {
+    left: 6vw;
+    top: 30vh;
+  }
+}
+
+/* Optional: minimale Ansicht (sehr kleine Geräte) */
+@media (max-width: 420px) {
+  .hero__headline {
+    font-size: calc(42vw + 8px);
+    line-height: 0.9;
+  }
+}

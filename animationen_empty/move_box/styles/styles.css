@@ -1,0 +1,48 @@
+.box {
+    border: 1px black solid;
+    width: 100px;
+    height: 100px;
+    position: absolute;
+}
+
+.box1 {
+    background-color: antiquewhite;
+    top: 0;
+    animation: 1000ms move-box infinite ease-in-out;
+}
+
+.box2 {
+    background-color: aqua;
+    top: 150px;
+    animation: 1000ms move-box infinite;
+}
+
+.box3 {
+    background-color: aquamarine;
+    bottom: 0;
+    animation: 1000ms move-box3 infinite ease-in-out;
+}
+
+@keyframes move-box {
+    0% {
+        left: 0;
+    }
+    50% {
+       left: calc(100% - 100px);
+    }
+    100% {
+        left: 0;
+    }
+}
+
+@keyframes move-box3 {
+    0% {
+        bottom: 0;
+    }
+    50% {
+        bottom: 20%;
+    }
+    100% {
+        bottom: 0;
+    }
+}

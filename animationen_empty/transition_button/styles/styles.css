@@ -1,0 +1,13 @@
+input {
+    padding: 1em;
+    background-color: aqua;
+    border: 1px black solid;
+    border-radius: 1em;
+}
+
+input:hover {
+    background-color: grey;
+    padding: 2em;
+    transition: background-color 0.3s linear;
+    transition: ease-in-out
+}

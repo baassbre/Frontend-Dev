@@ -1,0 +1,162 @@
+
+* { box-sizing: border-box; } /* Padding und Border werden zur Gesamtbreite addiert */
+html,body{ height:100%; } /* für min-height:100vh */
+
+body{
+  margin:0;
+  font-family: Inter;
+  background:#ffffff;
+  color:#000;
+overflow-x: hidden; /* verhindert horizontales Scrollen, Ränder werden aber abgeschnitten */
+}
+
+/* -- Sidebar (vertikal, links) -- */
+.sidebar{
+  position:fixed;
+  left:28px;
+  top:40px;
+  z-index:30;
+}
+.sidebar__list{
+  list-style:none;
+  padding:0;
+  margin:0;
+  display:flex;
+  flex-direction:column;
+  gap:18px;
+}
+.sidebar__link{
+  text-decoration:none;
+  color: #111;
+  font-size:0.95rem;
+  letter-spacing:0.02em;
+  opacity:0.92;
+}
+.sidebar__link:focus,
+.sidebar__link:hover{
+  opacity:1;
+  outline: none;
+  text-decoration: underline;
+}
+
+
+
+/* -- Bild1 (.svg) -- */
+svg {
+  min-height:100vh;
+  display:flex;
+  flex: 1 1 300px; /* Flex-Grow, Flex-Shrink, Flex-Basis */
+  position:relative;
+  top: 200px;
+  overflow:visible; /* -- Randabfallend -- */
+}
+
+.cls-1 {
+  fill: #72c63e;
+}
+
+.cls-2 {
+  fill: #9a6e51;
+}
+
+.cls-3 {
+  fill: #c0537a;
+}
+
+.cls-4 {
+  fill: #68ca49;
+}
+
+.cls-5 {
+  fill: #a67e96;
+}
+
+.cls-6 {
+  fill: #d94ea6;
+}
+
+.cls-7 {
+  font-family: Inter-Bold, Inter;
+  font-size: 100px;
+  font-variation-settings: 'opsz' 14, 'wght' 700;
+  font-weight: 700;
+  letter-spacing: .06em;
+}
+
+.cls-8 {
+  fill: #f0eeec;
+}
+
+.cls-9 {
+  fill: #413738;
+}
+
+.cls-10 {
+  fill: #9eb998;
+}
+
+.cls-11 {
+  fill: #895c75;
+}
+
+.cls-12 {
+  fill: #61595b;
+}
+
+.cls-13 {
+  fill: #8c924b;
+}
+
+.cls-14 {
+  fill: #cac8cb;
+}
+
+.cls-15 {
+  fill: #9f9f9f;
+}
+
+.cls-16 {
+  fill: #b74b73;
+}
+
+.cls-17 {
+  fill: #7cbd47;
+}
+
+.cls-18 {
+  fill: #7a594d;
+}
+
+.cls-19 {
+  fill: #64724c;
+}
+
+.cls-20 {
+  fill: #78435d;
+}
+
+.cls-21 {
+  fill: #77455e;
+}
+
+.cls-22 {
+  fill: #a2a0a5;
+}
+
+.cls-23 {
+  fill: #847880;
+}
+
+.cls-24 {
+  font-family: Inter-Regular, Inter;
+  font-size: 500px;
+  font-variation-settings: 'opsz' 14, 'wght' 400;
+}
+
+.cls-25 {
+  fill: #7f7d7e;
+}
+
+.cls-26 {
+  fill: #7e7b7d;
+}

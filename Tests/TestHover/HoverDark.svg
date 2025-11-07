@@ -1,0 +1,281 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2182.35 747.1">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #2b2b2b;
+      }
+
+      .cls-2 {
+        fill: #444;
+      }
+
+      .cls-3, .cls-4 {
+        font-family: Inter-Bold, Inter;
+        font-size: 100px;
+        font-variation-settings: 'opsz' 14, 'wght' 700;
+        font-weight: 700;
+        letter-spacing: .06em;
+      }
+
+      .cls-3, .cls-5, .cls-6 {
+        fill: #fff;
+      }
+
+      .cls-7 {
+        fill: #b57400;
+      }
+
+      .cls-8 {
+        fill: #d38d00;
+      }
+
+      .cls-9 {
+        fill: #3c3c3c;
+      }
+
+      .cls-10 {
+        fill: #727272;
+      }
+
+      .cls-11 {
+        fill: #ff5ac4;
+      }
+
+      .cls-12 {
+        fill: #5b0032;
+      }
+
+      .cls-13 {
+        fill: #7f5304;
+      }
+
+      .cls-14 {
+        fill: #aaa;
+      }
+
+      .cls-15 {
+        fill: #b9b9ba;
+      }
+
+      .cls-16 {
+        fill: #3e3e3e;
+      }
+
+      .cls-17 {
+        fill: #684800;
+      }
+
+      .cls-18 {
+        fill: #77003f;
+      }
+
+      .cls-19 {
+        fill: #8b8b8c;
+      }
+
+      .cls-20 {
+        fill: #9d9d9d;
+      }
+
+      .cls-21 {
+        fill: #757575;
+      }
+
+      .cls-22 {
+        fill: #a0a0a0;
+      }
+
+      .cls-23 {
+        fill: #61595b;
+      }
+
+      .cls-24 {
+        fill: #5d5d5d;
+      }
+
+      .cls-25 {
+        fill: #636363;
+      }
+
+      .cls-26 {
+        fill: #ddd;
+      }
+
+      .cls-27 {
+        fill: #608700;
+      }
+
+      .cls-28 {
+        fill: #a5cc00;
+      }
+
+      .cls-29 {
+        fill: #848484;
+      }
+
+      .cls-30 {
+        fill: #7d7d7d;
+      }
+
+      .cls-31 {
+        fill: #cac8cb;
+      }
+
+      .cls-32 {
+        fill: #546b00;
+      }
+
+      .cls-6, .cls-33 {
+        font-family: Inter-Regular, Inter;
+        font-size: 500px;
+        font-variation-settings: 'opsz' 14, 'wght' 400;
+      }
+
+      .cls-34 {
+        fill: #42383a;
+      }
+
+      .cls-35 {
+        fill: #565656;
+      }
+
+      .cls-36 {
+        fill: #ce005e;
+      }
+
+      .cls-37 {
+        fill: silver;
+      }
+
+      .cls-38 {
+        fill: #3e5b00;
+      }
+
+      .cls-39 {
+        fill: #2e2e2e;
+      }
+
+      .cls-40 {
+        fill: #83ad00;
+      }
+
+      .cls-41 {
+        fill: #282828;
+      }
+
+      .cls-42 {
+        fill: #a2a2a2;
+      }
+
+      .cls-43 {
+        fill: #936200;
+      }
+
+      .cls-44 {
+        fill: #493e00;
+      }
+
+      .cls-45 {
+        fill: #a2a0a5;
+      }
+
+      .cls-46 {
+        fill: #333;
+      }
+
+      .cls-47 {
+        fill: #e517a1;
+      }
+
+      .cls-48 {
+        fill: #cacaca;
+      }
+
+      .cls-49 {
+        fill: #4c4c4c;
+      }
+
+      .cls-50 {
+        fill: #729b00;
+      }
+
+      .cls-51 {
+        fill: #7e7b7d;
+      }
+
+      .cls-52 {
+        fill: #a00049;
+      }
+    </style>
+  </defs>
+  <g id="Ebene_1" data-name="Ebene 1">
+    <rect class="cls-5" y="0" width="1964.23" height="671.06"/>
+    <text class="cls-33" transform="translate(218.11 507.93)"><tspan x="0" y="0">design</tspan></text>
+    <text class="cls-4" transform="translate(505.59 198.63)"><tspan x="0" y="0">visual</tspan></text>
+    <g>
+      <rect class="cls-5" y="381.67" width="1764.22" height="160"/>
+      <g>
+        <rect class="cls-28" x="1681.94" y="381.67" width="40" height="40"/>
+        <rect class="cls-40" x="1721.94" y="381.67" width="40" height="40"/>
+        <rect class="cls-50" x="1761.94" y="381.67" width="40" height="40"/>
+        <rect class="cls-27" x="1801.94" y="381.67" width="40" height="40"/>
+        <rect class="cls-32" x="1841.94" y="381.67" width="40" height="40"/>
+        <rect class="cls-38" x="1881.94" y="381.67" width="40" height="40"/>
+        <rect class="cls-8" x="1681.94" y="421.67" width="40" height="40"/>
+        <rect class="cls-7" x="1721.94" y="421.67" width="40" height="40"/>
+        <rect class="cls-43" x="1761.94" y="421.67" width="40" height="40"/>
+        <rect class="cls-13" x="1801.94" y="421.67" width="40" height="40"/>
+        <rect class="cls-17" x="1841.94" y="421.67" width="40" height="40"/>
+        <rect class="cls-44" x="1881.94" y="421.67" width="40" height="40"/>
+        <rect class="cls-11" x="1681.94" y="461.67" width="40" height="40"/>
+        <rect class="cls-47" x="1721.94" y="461.67" width="40" height="40"/>
+        <rect class="cls-36" x="1761.94" y="461.67" width="40" height="40"/>
+        <rect class="cls-52" x="1801.94" y="461.67" width="40" height="40"/>
+        <rect class="cls-18" x="1841.94" y="461.67" width="40" height="40"/>
+        <rect class="cls-12" x="1881.94" y="461.67" width="40" height="40"/>
+        <rect class="cls-26" x="1681.94" y="501.67" width="40" height="40"/>
+        <rect class="cls-31" x="1721.94" y="501.67" width="40" height="40"/>
+        <rect class="cls-45" x="1761.94" y="501.67" width="40" height="40"/>
+        <rect class="cls-51" x="1801.94" y="501.67" width="40" height="40"/>
+        <rect class="cls-23" x="1841.94" y="501.67" width="40" height="40"/>
+        <rect class="cls-34" x="1881.94" y="501.67" width="40" height="40"/>
+      </g>
+    </g>
+    <rect class="cls-5" x="1075.55" y="105.6" width="124.68" height="91.98"/>
+  </g>
+  <g id="Ebene_2" data-name="Ebene 2">
+    <rect width="1964.23" height="671.06"/>
+    <text class="cls-6" transform="translate(218.11 507.93)"><tspan x="0" y="0">design</tspan></text>
+    <text class="cls-3" transform="translate(505.59 198.63)"><tspan x="0" y="0">visual</tspan></text>
+    <g>
+      <rect y="381.67" width="1764.22" height="160"/>
+      <g>
+        <rect class="cls-15" x="1681.94" y="381.67" width="40" height="40"/>
+        <rect class="cls-22" x="1721.94" y="381.67" width="40" height="40"/>
+        <rect class="cls-29" x="1761.94" y="381.67" width="40" height="40"/>
+        <rect class="cls-25" x="1801.94" y="381.67" width="40" height="40"/>
+        <rect class="cls-2" x="1841.94" y="381.67" width="40" height="40"/>
+        <rect class="cls-1" x="1881.94" y="381.67" width="40" height="40"/>
+        <rect class="cls-14" x="1681.94" y="421.67" width="40" height="40"/>
+        <rect class="cls-19" x="1721.94" y="421.67" width="40" height="40"/>
+        <rect class="cls-10" x="1761.94" y="421.67" width="40" height="40"/>
+        <rect class="cls-35" x="1801.94" y="421.67" width="40" height="40"/>
+        <rect class="cls-16" x="1841.94" y="421.67" width="40" height="40"/>
+        <rect class="cls-39" x="1881.94" y="421.67" width="40" height="40"/>
+        <rect class="cls-37" x="1681.94" y="461.67" width="40" height="40"/>
+        <rect class="cls-20" x="1721.94" y="461.67" width="40" height="40"/>
+        <rect class="cls-21" x="1761.94" y="461.67" width="40" height="40"/>
+        <rect class="cls-49" x="1801.94" y="461.67" width="40" height="40"/>
+        <rect class="cls-46" x="1841.94" y="461.67" width="40" height="40"/>
+        <rect class="cls-41" x="1881.94" y="461.67" width="40" height="40"/>
+        <rect class="cls-26" x="1681.94" y="501.67" width="40" height="40"/>
+        <rect class="cls-48" x="1721.94" y="501.67" width="40" height="40"/>
+        <rect class="cls-42" x="1761.94" y="501.67" width="40" height="40"/>
+        <rect class="cls-30" x="1801.94" y="501.67" width="40" height="40"/>
+        <rect class="cls-24" x="1841.94" y="501.67" width="40" height="40"/>
+        <rect class="cls-9" x="1881.94" y="501.67" width="40" height="40"/>
+      </g>
+    </g>
+  </g>
+</svg>

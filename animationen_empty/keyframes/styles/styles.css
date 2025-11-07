@@ -1,0 +1,29 @@
+.schiff {
+    position: relative;
+    font-size: 3em;
+    display: inline-block;
+    transform: scaleX(-1); 
+    transform-origin: center;
+    animation: boat 2000ms ease-in-out infinite;
+}
+
+@keyframes boat {
+    0% {
+        left: 0;
+    }
+    45% {
+        left: calc(100% - 50px); 
+        transform: scaleX(-1);  
+    }
+    50% {
+        left: calc(100% - 50px);  
+    transform: scaleX(1);
+    }
+    80% {
+        left: 0;  
+        transform: scaleX(1);  
+    }
+    100% {
+        left: 0;  
+    }
+}
